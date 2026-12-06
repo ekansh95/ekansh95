@@ -4,6 +4,8 @@
 
 I build clean, tested, well-designed web apps and take features from requirements to production. Right now I'm at **Persistent Systems**, working on Proofpoint's Unified Threat Protection platform. Before that, I led frontend work for client products like **Listen360**, an NPS-based customer engagement platform.
 
+Most of my work lives in private company and client repositories. The contribution graph below gives a better picture of my day-to-day activity.
+
 ### What I do
 
 - 🧩 Build reusable, component-driven UIs that are responsive and accessible
