@@ -15,12 +15,12 @@ I build clean, tested, well-designed web apps and take features from requirement
 
 ### Tech I work with
 
-**Languages:** JavaScript (ES6+), TypeScript, HTML, CSS
-**Frameworks:** React, Next.js, Vue.js
-**State & data:** Redux Toolkit, React Query, REST APIs
-**Styling:** Tailwind CSS, Material UI, Ant Design, Styled Components
-**Testing:** Jest, React Testing Library
-**Also:** PHP (Laravel, Symfony), MySQL, PostgreSQL, Git, CI/CD, Node.js, Python
+- **Languages:** JavaScript (ES6+), TypeScript, HTML, CSS
+- **Frameworks:** React, Next.js, Vue.js
+- **State & data:** Redux Toolkit, React Query, REST APIs
+- **Styling:** Tailwind CSS, Material UI, Ant Design, Styled Components
+- **Testing:** Jest, React Testing Library
+- **Also:** PHP (Laravel, Symfony), Node.js, Python, MySQL, PostgreSQL, Git, CI/CD
 
 ### Let's connect
 
