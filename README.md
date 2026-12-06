@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ekansh 👋
 
-<!--
-**ekansh95/ekansh95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Frontend Engineer** · 8 years building product UIs with **React, Next.js and TypeScript** · Pune, India (open to remote)
 
-Here are some ideas to get you started:
+I build clean, tested, well-designed web apps and take features from requirements to production. Right now I'm at **Persistent Systems**, working on Proofpoint's Unified Threat Protection platform. Before that, I led frontend work for client products like **Listen360**, an NPS-based customer engagement platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+
+- 🧩 Build reusable, component-driven UIs that are responsive and accessible
+- 🎨 Turn designs into production-ready interfaces
+- 🔄 Manage complex app state and integrate REST APIs with backend teams
+- ✅ Write unit and integration tests to keep releases stable
+- 🤝 Mentor junior developers, review pull requests, and work across time zones in Agile teams
+- 🤖 Use AI-assisted tools (Claude Code, Cursor) to ship faster without lowering quality
+
+### Tech I work with
+
+**Languages:** JavaScript (ES6+), TypeScript, HTML, CSS
+**Frameworks:** React, Next.js, Vue.js
+**State & data:** Redux Toolkit, React Query, REST APIs
+**Styling:** Tailwind CSS, Material UI, Ant Design, Styled Components
+**Testing:** Jest, React Testing Library
+**Also:** PHP (Laravel, Symfony), MySQL, PostgreSQL, Git, CI/CD, Node.js, Python
+
+### Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/ekansh-verma-724b2012a/) · ✉️ ekanshverma18@gmail.com
+
+💼 Open to senior frontend roles on product-focused teams.
